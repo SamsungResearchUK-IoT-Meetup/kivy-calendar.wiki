@@ -1,4 +1,4 @@
-Welcome to the kivy-calendar test tool wiki!
+# Welcome to the kivy-calendar test tool wiki!
 
 ![IoT Main Image](https://github.com/SamsungResearchUK-IoT-Meetup/kivy-calendar/blob/master/assets/kivy.jpg)
 
