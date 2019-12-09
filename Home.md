@@ -57,11 +57,19 @@ The application can be run by going to the calendar dir to run the Samsung calen
 ```
 The first GUI should look something like this:
 
+![New Meeting UI](https://github.com/SamsungResearchUK-IoT-Meetup/kivy-calendar/blob/master/documents/storyboard/new-meeting-dialogue.png)
 
 
 
 ## Layout Managers
+There are 2 main GUI's. One for creating a meeting. The other for viewing your meeting on a calendar output. This section of the Wiki explains the main functions of the GUI software components and where to bind code to.
+### New Meeting Layout Manager
+The new meeting Layout manager is a set size UI (550w x 750h) pixels containing 3 sub layout managers within a BoxLayout manager for the main window shown below:
 
+![New Meeting Layout Manager](https://github.com/SamsungResearchUK-IoT-Meetup/kivy-calendar/blob/master/documents/storyboard/new-meeting-layout.png)
+
+### Calendar Layout Manager
+TODO
 
 
 ## Binding Points
