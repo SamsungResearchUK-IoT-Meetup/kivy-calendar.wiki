@@ -20,7 +20,7 @@ First things first. Before cloning the repo you should setup a python virtual en
 The **kivy_calendar** project is a simple GUI that takes in user data from a **New Meeting** user interface and displays on a **Calendar**. It provides a simple event driven interface. The project is left so that the calendar data can be used to be stored, manipulated or converted with other software programs or packages. Once you have setup your virtual environment (we will assume a project name of kivy_venv for the rest of this document) clone this repo:
 
 ```bash
-   $> git clone https://github.com/kiok46/Kivy-Calender
+   $> git clone https://github.com/SamsungResearchUK-IoT-Meetup/kivy-calendar.git
    $> cd kivy-calendar
 ```
 
