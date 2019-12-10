@@ -37,6 +37,7 @@ The application can be run by going to the calendar dir to run the Samsung calen
 
 ```bash
    $> cd calendar
+   $> python samsungcalendar.py
    [INFO   ] [Logger      ] Record log in /home/nherriot/.kivy/logs/kivy_19-12-09_104.txt
    [INFO   ] [Kivy        ] v1.11.1
    [INFO   ] [Kivy        ] Installed at "/home/nherriot/virtalenv/kivy_venv/lib/python3.6/site-packages
