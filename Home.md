@@ -26,7 +26,7 @@ The **kivy_calendar** project is a simple GUI that takes in user data from a **N
 
 
 ## Installing Kivy And Other Software Packages
-To install all the required pacakges use *pip*. There is a requirements file within the repo that contains all the installed python packages. To install all the python packages do:
+The **kivy-calendar** application uses python 3.6 and Kivy 1.11. To install all the required pacakges use *pip*. There is a requirements file within the repo that contains all the installed python packages. To install all the python packages do:
 
 ```bash
    $> pip install -r requirements.txt
